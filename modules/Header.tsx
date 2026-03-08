@@ -4,9 +4,9 @@ const Header = () => {
   return (
     <div>
         <ul>
-            <Link>Home</Link>
-            <Link>About</Link>
-            <Link>Home</Link>
+            <Link href={"/"}>Home</Link>
+            <Link href={"about"}>About</Link>
+            <Link href={"services"}>Home</Link>
         </ul>
     </div>
   )
